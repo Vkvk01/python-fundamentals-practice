@@ -1,0 +1,22 @@
+python-fundamentals-practice/
+│
+├── 01_basics/
+│   ├── q1_arithmetic.py
+│   ├── q2_rounding.py
+│   ├── q3_square_cube.py
+│
+├── 02_operators/
+│   ├── q6_greater.py
+│   ├── q7_even_odd.py
+│   ├── q10_divisible.py
+│
+├── 03_conditionals/
+│   ├── q11_grades.py
+│   ├── q13_leap_year.py
+│   ├── q15_three_digit.py
+│
+├── 04_logic_building/
+│   ├── q16_salary.py
+│   ├── q18_triangle.py
+│
+└── README.md
